@@ -4,7 +4,9 @@ import userRouter from "../routes/userRouter.js"
 import productRouter from '../routes/productRouter.js'
 
 const app = express()
-app.listen(3000)
+app.listen(3000,()=>{
+    console.log("Server is running in port 3000")
+})
 
 app.get("/",(req,res)=>{
     res.send("Hello")
